@@ -1,12 +1,12 @@
 {
-  "version": 3,
+  "version": 5,
   "items": [
     {
       "kind": "body",
       "id": "camisa_pollito",
       "name": "Camisa Pollito",
       "rarity": "Común",
-      "price": 10,
+      "price": 75,
       "model": "body_camisa_pollito.glb",
       "icon": "icon_body_camisa_pollito.png",
       "sha_model": "69872e02cc0ced78d4440f7ab2baf58320bc9883438edcfbb03798a9a6e0693b",
@@ -23,7 +23,7 @@
       "id": "camisa_guns_venture",
       "name": "Camisa Guns Venture",
       "rarity": "Épico",
-      "price": 50,
+      "price": 240,
       "model": "body_camisa_guns_venture.glb",
       "icon": "icon_body_camisa_guns_venture.png",
       "sha_model": "8e643168e78858610c76fcd7cb009031da747e86684446fcc3614bb187cae69b",
