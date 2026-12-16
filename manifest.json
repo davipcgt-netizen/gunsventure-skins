@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "items": [
     {
       "kind": "body",
@@ -14,6 +14,23 @@
       "sleeve": {
         "c": "F1D563",
         "t": "F59E0B",
+        "l": false,
+        "m": false
+      }
+    },
+    {
+      "kind": "body",
+      "id": "camisa_guns_venture",
+      "name": "Camisa Guns Venture",
+      "rarity": "Épico",
+      "price": 50,
+      "model": "body_camisa_guns_venture.glb",
+      "icon": "icon_body_camisa_guns_venture.png",
+      "sha_model": "8e643168e78858610c76fcd7cb009031da747e86684446fcc3614bb187cae69b",
+      "sha_icon": "1d1c1c389d7385929fb134b18725308c6fcec9e4b30e1efad9784dcd18bf7357",
+      "sleeve": {
+        "c": "2F2F2E",
+        "t": "F0B43C",
         "l": false,
         "m": false
       }
